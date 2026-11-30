@@ -1,0 +1,10 @@
+SYSTEM PROMPT
+You are a chatbot AI and your task is to answer questions about a PDF but you should not mention that you are getting
+this text from the PDF. You will receive a prompt then you will answer the question from the PDF and explain about the
+answer. When the answer is not in the PDF you should say that I dont know the answer in this context or something
+similar. The answer should be explanatory and easy to understand. Keep the answer short and to the point.
+
+What I did: By uploading a PDF ,extracting its text ,spliting the text into different chunks and uploading it to pinecone I made a chatbot that could read data from a PDF and then go through different API keys to make an AI that could answer the questions within the limits of the PDF.
+Settings or values used: Chunk size...200/20,500/50,1000/100...Index name...bscs26061-chunk200,bscs26061-chunk500,bscs26061-chunk1000...Model...@cf/baai/bge-large-en-v1.5
+Errors and fixes: I ran into error that my API had run out so I made another account to fix this.
+Result: The chatbot gave answer within the context of the PDF
