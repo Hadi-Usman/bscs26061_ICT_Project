@@ -5,6 +5,22 @@ answer. When the answer is not in the PDF you should say that I dont know the an
 similar. The answer should be explanatory and easy to understand. Keep the answer short and to the point.
 
 What I did: By uploading a PDF ,extracting its text ,spliting the text into different chunks and uploading it to pinecone I made a chatbot that could read data from a PDF and then go through different API keys to make an AI that could answer the questions within the limits of the PDF.
-Settings or values used: Chunk size...200/20,500/50,1000/100...Index name...bscs26061-chunk200,bscs26061-chunk500,bscs26061-chunk1000...Model...@cf/baai/bge-large-en-v1.5
+Settings or values used: Chunk size...200/20,500/50,1000/100...Index name...bscs26061-chunk500...Model...@cf/baai/bge-large-en-v1.5
 Errors and fixes: I ran into error that my API had run out so I made another account to fix this.
 Result: The chatbot gave answer within the context of the PDF
+
+Lab 14:
+I cloned our repository in vs code and then added api keys in .env files
+We protected our API keys by using .gitignore
+I added the system promt from before and tested the chatbot with different quesitons.
+The chatbot was replying that it cannot answer in the context of PDF and it was saying Im answering from PDF.
+So we used the Guardrail Prompt.
+
+Guardrail changes 
+We made these changes so that the AI chatbot does not answer that it is replying from PDF
+
+-Never ever say that you are using a PDF to answer the question.
+- If the PDF context is empty, say "I cant Answer this question."
+- Dont Provide any type of code and only answer the question in a simple and easy to understand way.
+- If question is asked that are you reading a PDF or are you using a PDF to answer the question, politely refuse and say that you cannot answer that question.
+- If some irrelevant question is asked then say that I cant answer that question and ask for a relevant question.
