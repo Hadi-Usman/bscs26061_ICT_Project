@@ -38,4 +38,9 @@ and
 i changed the guardrail promt a bit 
 and i asked the ai to make some changes in the frontend to my liking
 make the chat cover almost the whole window right now it looks like a separate box on the window but i dont like it and on the left side show the prev chats only if the user presses new chat and whenever the user presses refresh everything is reset and no changes in the backend and if required ask first and then make minimal changes
-i only used AI in the lab 15 to make the frontend 
+i only used AI in the lab 15 to make the frontend and the rest of the lab 13 and 14 i did myself without AI.
+now i pushed the project to github with the public files and as the ai made changes in all of the files so i used git add . to add all the files
+i made an account on vercel to deploy my project there and i linked my github account then i deployed it on vercel
+                                                        
+                                                        
+                                                        The END...
