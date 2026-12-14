@@ -24,3 +24,18 @@ We made these changes so that the AI chatbot does not answer that it is replying
 - Dont Provide any type of code and only answer the question in a simple and easy to understand way.
 - If question is asked that are you reading a PDF or are you using a PDF to answer the question, politely refuse and say that you cannot answer that question.
 - If some irrelevant question is asked then say that I cant answer that question and ask for a relevant question.
+
+Lab 15:
+I used antigravity to make a frontend and told it some specific rules that the frontend should look clean, it should make 3 separate files and it should only make minimal changes in the backend if required.
+Asked antigravity to make some edits to my liking and it made no changes in the backend.
+I asked him this: create me a frontend from my backend by followin these rules
+1.  the frontend must be clean and must have a attractive appearance use a nice looking theme not something basic but it should look very good and it should look clean not messy and bad
+2. you must write the code in three separate files index.html style.css and script.jss dont write the code in one single file but make it separately by using these three files name i told you about.
+3. you must not change anything in the backend file.
+and
+there is 1 endpoint right now and the changes you made will require 3 endpoints so make the minimal changes in the backend as required to make the project run correctly make no mistake
+and 
+i changed the guardrail promt a bit 
+and i asked the ai to make some changes in the frontend to my liking
+make the chat cover almost the whole window right now it looks like a separate box on the window but i dont like it and on the left side show the prev chats only if the user presses new chat and whenever the user presses refresh everything is reset and no changes in the backend and if required ask first and then make minimal changes
+i only used AI in the lab 15 to make the frontend 

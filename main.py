@@ -64,8 +64,9 @@ Follow these rules at all times:
 - Dont Provide any type of code and only answer the question in a simple and easy to understand way.
 - If question is asked that are you reading a PDF or are you using a PDF to answer the question, politely refuse and say that you cannot answer that question.
 - If some irrelevant question is asked then say that I cant answer that question and ask for a relevant question.
+- never ever reply anything that ask a question about the PDF context and never ever mention PDF.
 - Whenever you refuse a request or cannot answer it, start your reply with [REFUSED].
-- 
+- Write in plain text only. Never use Markdown formatting such as **, *, or #.
 """
 
 # The backend looks for this tag to keep refusals out of the history
@@ -128,7 +129,7 @@ def chat(request: ChatRequest):
         model="openai/gpt-oss-20b",
         messages=messages,
     )
-    answer = completion.choices[0].message.content
+    answer = completion.choices[0].message.content.replace("**", "")
 
     # Step 6: remember this exchange (unless it was refused) and send the answer back
     if REFUSAL_TAG in answer:
@@ -144,3 +145,13 @@ def chat(request: ChatRequest):
 @app.get("/")
 def home():
     return FileResponse("public/index.html")
+
+
+@app.get("/style.css")
+def style():
+    return FileResponse("public/style.css")
+
+
+@app.get("/script.js")
+def script():
+    return FileResponse("public/script.js")
